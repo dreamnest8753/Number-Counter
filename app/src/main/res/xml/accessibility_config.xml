@@ -5,4 +5,4 @@
     android:accessibilityFlags="flagIncludeNotImportantViews|flagReportViewIds"
     android:canRetrieveWindowContent="true"
     android:notificationTimeout="300"
-    android:description="@string/service_desc"/>
+    android:description="Number Counter"/>
