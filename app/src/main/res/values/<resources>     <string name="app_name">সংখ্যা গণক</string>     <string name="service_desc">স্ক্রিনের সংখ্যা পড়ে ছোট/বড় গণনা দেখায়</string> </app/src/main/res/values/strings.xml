@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">সংখ্যা গণক</string>
+    <string name="service_desc">স্ক্রিনের সংখ্যা পড়ে ছোট/বড় গণনা দেখায়</string>
+</resources>
