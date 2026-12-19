@@ -1,4 +1,4 @@
-package com.example.numbercounter
+ackage com.example.numbercounter
 
 import android.accessibilityservice.AccessibilityService
 import android.graphics.Bitmap
