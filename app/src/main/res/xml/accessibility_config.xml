@@ -4,5 +4,4 @@
     android:accessibilityFeedbackType="feedbackGeneric"
     android:accessibilityFlags="flagIncludeNotImportantViews|flagReportViewIds"
     android:canRetrieveWindowContent="true"
-    android:notificationTimeout="300"
-    android:description="Number Counter"/>
+    android:notificationTimeout="300"/>
